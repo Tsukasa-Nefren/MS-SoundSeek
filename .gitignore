@@ -1,0 +1,25 @@
+﻿# Build output
+bin/
+obj/
+publish/
+dist/
+artifacts/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+*.rsuser
+
+# Logs & archives
+*.log
+*.tgz
+*.tar.gz
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

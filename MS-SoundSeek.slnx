@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MS-SoundSeek/MS-SoundSeek.csproj" />
+  </Folder>
+</Solution>
